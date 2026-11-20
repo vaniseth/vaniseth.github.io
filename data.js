@@ -252,8 +252,8 @@ themes: [
       venueLong: '34th ACM International Conference on Information and Knowledge Management',
       links: [
         { label: 'paper', url: 'https://doi.org/10.1145/3746252.3761037' },
-        { label: 'code', url: '' },
-        { label: 'pdf', url: 'https://dl.acm.org/doi/pdf/10.1145/3746252.3761037' }
+        { label: 'pdf', url: 'https://dl.acm.org/doi/pdf/10.1145/3746252.3761037' },
+        { label: 'slides', url: 'https://mailmissouri-my.sharepoint.com/:p:/g/personal/vs4ky_umsystem_edu/IQAHTeUm7LbCSr2zQyQMlHbnAdNW1opcS3LJDuhMMvknCog?e=pJOjjq' }
       ]
     },
     {
@@ -281,7 +281,8 @@ themes: [
       venueLong: '2025 IEEE International Conference on Human-Machine Systems',
       links: [
         { label: 'paper', url: 'https://ieeexplore.ieee.org/abstract/document/11154195' },
-        { label: 'pdf', url: 'https://drive.google.com/file/d/1heLQ0nVpR1T1KVSgKunSOS24GJKB9p9m/view' }
+        { label: 'pdf', url: 'https://drive.google.com/file/d/1heLQ0nVpR1T1KVSgKunSOS24GJKB9p9m/view' },
+        {label: 'slides', url: 'https://mailmissouri-my.sharepoint.com/:p:/g/personal/vs4ky_umsystem_edu/IQCXq7uqjEF8TKKe8nZZdfzIARH5Zfi2I7U4JCMMgE7hLGk?e=G7xBgC'}
       ]
     }
   ],
