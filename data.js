@@ -208,8 +208,9 @@ themes: [
       venueLong: '2026 IEEE International Conference on Human-Machine Systems',
       links: [
         { label: 'pdf', url: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=11602220' },
-        { label: 'code', url: '' },
-        { label: 'paper', url: 'https://doi.org/10.1109/ICHMS69701.2026.11602220' }
+        { label: 'paper', url: 'https://doi.org/10.1109/ICHMS69701.2026.11602220' },
+        { label: 'slides', url: 'https://mailmissouri-my.sharepoint.com/:p:/g/personal/vs4ky_umsystem_edu/IQCdZZUidri1RJaFQRmg1Dx8AQ3ga-LNtxK90s3iP0sF4Bs?e=g84iLp' },
+        { label: 'demo', url: 'https://langshield.vercel.app/' }
       ]
     },
     {
@@ -266,7 +267,8 @@ themes: [
       links: [
         { label: 'paper', url: 'https://ieeexplore.ieee.org/abstract/document/11418001' },
         { label: 'pdf', url: 'https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11418001' },
-        { label: 'code', url: '' }
+        { label: 'slides', url: 'https://mailmissouri-my.sharepoint.com/:p:/g/personal/vs4ky_umsystem_edu/IQD5WiJsPQKEQ7NSIt9nwBySATNk2MfjBAHD4F4Hcg8OHsY?e=fXsHbg' },
+        { label: 'demo video', url: 'https://mailmissouri-my.sharepoint.com/:v:/g/personal/vs4ky_umsystem_edu/IQAyXRHZCwkLQZU0f16medoDAW7C0jRN6M-hNbDhuIHUPfk?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=WoDoHz' }
       ]
     },
     {
